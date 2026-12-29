@@ -1,5 +1,18 @@
 # Campus Lost and Found Portal (`fsd3-mt2`)
 
+**Student Name:** Abhishek Yadav  
+**Roll Number:** 2500320100054
+
+## Live Deployment (Render)
+
+- **Frontend (Live App):** https://fsd3-mt2-frontend-klf8.onrender.com
+- **Backend (Live API):** https://fsd3-mt2-backend-196l.onrender.com
+- **Health Check:** https://fsd3-mt2-backend-196l.onrender.com/api/health
+- **Items API:** https://fsd3-mt2-backend-196l.onrender.com/api/items
+- **Dashboard API:** https://fsd3-mt2-backend-196l.onrender.com/api/dashboard
+
+> Note: Render's free backend sleeps after 15 minutes of inactivity, so the first request may take 30–60 seconds to wake up.
+
 Full Stack Development – MT2 Practical Examination project built with **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose**.
 
 ## Features
